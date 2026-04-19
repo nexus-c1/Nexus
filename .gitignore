@@ -1,0 +1,53 @@
+# ---- macOS / Finder ----
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+
+# ---- Xcode ----
+DerivedData/
+*.xcuserdata/
+*.xcuserstate
+*.xcuserdatad
+*.xccheckout
+*.xcscmblueprint
+*.moved-aside
+*.ipa
+*.dSYM
+*.dSYM.zip
+*.xcresult/
+
+# ---- Swift Package Manager ----
+.build/
+.swiftpm/
+Package.resolved
+
+# ---- Instruments / profiling ----
+*.trace
+*.instrument
+
+# ---- Logs ----
+*.log
+
+# ---- Temporary / backups ----
+*~
+*.swp
+*.swo
+*.tmp
+*.bak
+*.old
+
+# ---- Local reference and build output ----
+ref/
+build/
+scripts/
+
+# ---- Secrets ----
+*.env
+.env.*
+secrets.plist
+
+# ---- Agent ----
+.github/copilot-instructions.md
+CLAUDE.md

@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Nexus uses your microphone to enable voice input.</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>Nexus uses your speech data to enable voice input.</string>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
+	<key>BGTaskSchedulerPermittedIdentifiers</key>
+	<array>
+		<string>$(PRODUCT_BUNDLE_IDENTIFIER).continued-processing.ai-stream.*</string>
+		<string>$(PRODUCT_BUNDLE_IDENTIFIER).continued-processing.local-runtime-download.*</string>
+	</array>
+	<key>CFBundleDocumentTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleTypeName</key>
+			<string>Nexus Compressed Chat</string>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>LSHandlerRank</key>
+			<string>Owner</string>
+			<key>LSItemContentTypes</key>
+			<array>
+				<string>com.nexus.chat-package</string>
+			</array>
+		</dict>
+		<dict>
+			<key>CFBundleTypeName</key>
+			<string>Nexus Compressed Project</string>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>LSHandlerRank</key>
+			<string>Owner</string>
+			<key>LSItemContentTypes</key>
+			<array>
+				<string>com.nexus.project-package</string>
+			</array>
+		</dict>
+	</array>
+	<key>NSBonjourServices</key>
+	<array>
+		<string>_nexus-live._tcp</string>
+	</array>
+	<key>NSCameraUsageDescription</key>
+	<string>Capture photos and scanned documents to attach them to your conversation.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Select photos to attach them to your conversation.</string>
+	<key>NexusWalletOrganizationName</key>
+	<string>Nexus</string>
+	<key>NexusWalletPassTypeIdentifier</key>
+	<string>pass.$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>NexusWalletTeamIdentifier</key>
+	<string>$(DEVELOPMENT_TEAM)</string>
+	<key>NSUbiquitousContainers</key>
+	<dict>
+		<key>iCloud.$(CFBundleIdentifier)</key>
+		<dict>
+			<key>NSUbiquitousContainerIsDocumentScopePublic</key>
+			<true/>
+			<key>NSUbiquitousContainerName</key>
+			<string>Nexus</string>
+			<key>NSUbiquitousContainerSupportedFolderLevels</key>
+			<string>ANY</string>
+		</dict>
+	</dict>
+	<key>NSUserActivityTypes</key>
+	<array>
+		<string>com.nexus.conversation.continuation</string>
+	</array>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>remote-notification</string>
+		<string>fetch</string>
+		<string>processing</string>
+	</array>
+	<key>UTExportedTypeDeclarations</key>
+	<array>
+		<dict>
+			<key>UTTypeConformsTo</key>
+			<array>
+				<string>public.zip-archive</string>
+			</array>
+			<key>UTTypeDescription</key>
+			<string>Nexus Compressed Chat</string>
+			<key>UTTypeIdentifier</key>
+			<string>com.nexus.chat-package</string>
+			<key>UTTypeTagSpecification</key>
+			<dict>
+				<key>public.filename-extension</key>
+				<array>
+					<string>ncc</string>
+				</array>
+				<key>public.mime-type</key>
+				<array>
+					<string>application/vnd.nexus.chat+zip</string>
+				</array>
+			</dict>
+		</dict>
+		<dict>
+			<key>UTTypeConformsTo</key>
+			<array>
+				<string>public.zip-archive</string>
+			</array>
+			<key>UTTypeDescription</key>
+			<string>Nexus Compressed Project</string>
+			<key>UTTypeIdentifier</key>
+			<string>com.nexus.project-package</string>
+			<key>UTTypeTagSpecification</key>
+			<dict>
+				<key>public.filename-extension</key>
+				<array>
+					<string>ncp</string>
+				</array>
+				<key>public.mime-type</key>
+				<array>
+					<string>application/vnd.nexus.project+zip</string>
+				</array>
+			</dict>
+		</dict>
+	</array>
+</dict>
+</plist>

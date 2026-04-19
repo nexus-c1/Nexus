@@ -1,0 +1,1502 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 100;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		FA6468BD2F76DAD7009CC4EA /* SwiftLlama in Frameworks */ = {isa = PBXBuildFile; productRef = FA6468BC2F76DAD7009CC4EA /* SwiftLlama */; };
+		FA7AE6F62F6D5B1900F02B06 /* Textual in Frameworks */ = {isa = PBXBuildFile; productRef = FA7AE6F52F6D5B1900F02B06 /* Textual */; };
+		FA8971672F6C3BF0005DB87F /* SwiftOpenAI in Frameworks */ = {isa = PBXBuildFile; productRef = FA8971662F6C3BF0005DB87F /* SwiftOpenAI */; };
+		FA89716E2F6C3ECE005DB87F /* AcknowList in Frameworks */ = {isa = PBXBuildFile; productRef = FA89716D2F6C3ECE005DB87F /* AcknowList */; };
+		FAC0A00331A0000000000001 /* NexusAgentCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FAC0A00131A0000000000001 /* NexusAgentCore.framework */; };
+		FAC0A00431A0000000000001 /* NexusAgentCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FAC0A00131A0000000000001 /* NexusAgentCore.framework */; };
+		FAC0A10131A0000000000001 /* NexusAgentCore/AgentToolName.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAC0A10531A0000000000001 /* NexusAgentCore/AgentToolName.swift */; };
+		FAC0A10231A0000000000001 /* NexusAgentCore/OpenAIAgentPayloads.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAC0A10631A0000000000001 /* NexusAgentCore/OpenAIAgentPayloads.swift */; };
+		FAC0A10331A0000000000001 /* NexusAgentCore/OpenAIToolDefinitionCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAC0A10731A0000000000001 /* NexusAgentCore/OpenAIToolDefinitionCatalog.swift */; };
+		FAC0A10431A0000000000001 /* NexusAgentCore/PromptContextSupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAC0A10831A0000000000001 /* NexusAgentCore/PromptContextSupport.swift */; };
+		FAC0A10931A1000000000001 /* Textual in Frameworks */ = {isa = PBXBuildFile; productRef = FA7AE6F52F6D5B1900F02B06 /* Textual */; };
+		FAD0DB692F7BE03800B88012 /* StoreKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FAD0DB682F7BE03800B88012 /* StoreKit.framework */; };
+		FAE5DCB42F838765001CEE4E /* NexusWatch Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = FAE5DC942F838764001CEE4E /* NexusWatch Watch App.app */; platformFilter = ios; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		FAFCFBA02F93799400D963E4 /* Markdown in Frameworks */ = {isa = PBXBuildFile; productRef = FAFCFB9F2F93799400D963E4 /* Markdown */; };
+		FAFF5A002F7D3CCE003681A0 /* SwiftTerm in Frameworks */ = {isa = PBXBuildFile; productRef = FAFF59FF2F7D3CCE003681A0 /* SwiftTerm */; };
+		FAFF5A022F7D3CCE003681A0 /* SwiftTermFuzz in Frameworks */ = {isa = PBXBuildFile; productRef = FAFF5A012F7D3CCE003681A0 /* SwiftTermFuzz */; };
+		FAFF5A042F7D3CCE003681A0 /* termcast in Frameworks */ = {isa = PBXBuildFile; productRef = FAFF5A032F7D3CCE003681A0 /* termcast */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		FAC0A00531A0000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FAF427CD2F6AC67B00450B20 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FAC0A00C31A0000000000001;
+			remoteInfo = NexusAgentCore;
+		};
+		FAC0A00631A0000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FAF427CD2F6AC67B00450B20 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FAC0A00C31A0000000000001;
+			remoteInfo = NexusAgentCore;
+		};
+		FAE5DCA12F838765001CEE4E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FAF427CD2F6AC67B00450B20 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FAE5DC932F838764001CEE4E;
+			remoteInfo = "NexusWatch Watch App";
+		};
+		FAE5DCAB2F838765001CEE4E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FAF427CD2F6AC67B00450B20 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FAE5DC932F838764001CEE4E;
+			remoteInfo = "NexusWatch Watch App";
+		};
+		FAE5DCB22F838765001CEE4E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FAF427CD2F6AC67B00450B20 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FAE5DC932F838764001CEE4E;
+			remoteInfo = "NexusWatch Watch App";
+		};
+		FAF427E72F6AC67B00450B20 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FAF427CD2F6AC67B00450B20 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FAF427D42F6AC67B00450B20;
+			remoteInfo = Nexus;
+		};
+		FAF427F12F6AC67B00450B20 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FAF427CD2F6AC67B00450B20 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FAF427D42F6AC67B00450B20;
+			remoteInfo = Nexus;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		FAE5DCB82F838765001CEE4E /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolder = Product;
+			files = (
+				FAE5DCB42F838765001CEE4E /* NexusWatch Watch App.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		FA2A61962F6ACA220055E4D4 /* Design.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Design.md; sourceTree = "<group>"; };
+		FAC0A00131A0000000000001 /* NexusAgentCore.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = NexusAgentCore.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		FAC0A10531A0000000000001 /* NexusAgentCore/AgentToolName.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NexusAgentCore/AgentToolName.swift; sourceTree = "<group>"; };
+		FAC0A10631A0000000000001 /* NexusAgentCore/OpenAIAgentPayloads.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NexusAgentCore/OpenAIAgentPayloads.swift; sourceTree = "<group>"; };
+		FAC0A10731A0000000000001 /* NexusAgentCore/OpenAIToolDefinitionCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NexusAgentCore/OpenAIToolDefinitionCatalog.swift; sourceTree = "<group>"; };
+		FAC0A10831A0000000000001 /* NexusAgentCore/PromptContextSupport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NexusAgentCore/PromptContextSupport.swift; sourceTree = "<group>"; };
+		FAD0DB682F7BE03800B88012 /* StoreKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = StoreKit.framework; path = System/Library/Frameworks/StoreKit.framework; sourceTree = SDKROOT; };
+		FAE5DC8F2F8383DA001CEE4E /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		FAE5DC942F838764001CEE4E /* NexusWatch Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "NexusWatch Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		FAE5DCA02F838765001CEE4E /* NexusWatch Watch AppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "NexusWatch Watch AppTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		FAE5DCAA2F838765001CEE4E /* NexusWatch Watch AppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "NexusWatch Watch AppUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		FAF427D52F6AC67B00450B20 /* Nexus.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Nexus.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FAF427E62F6AC67B00450B20 /* NexusTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = NexusTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		FAF427F02F6AC67B00450B20 /* NexusUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = NexusUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		FAF427F82F6AC67B00450B20 /* Exceptions for "Nexus" folder in "Nexus" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = FAF427D42F6AC67B00450B20 /* Nexus */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		FAC0A00231A0000000000001 /* NexusAgentCore */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = NexusAgentCore;
+			sourceTree = "<group>";
+		};
+		FAE5DC952F838764001CEE4E /* NexusWatch Watch App */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "NexusWatch Watch App";
+			sourceTree = "<group>";
+		};
+		FAE5DCA32F838765001CEE4E /* NexusWatch Watch AppTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "NexusWatch Watch AppTests";
+			sourceTree = "<group>";
+		};
+		FAE5DCAD2F838765001CEE4E /* NexusWatch Watch AppUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "NexusWatch Watch AppUITests";
+			sourceTree = "<group>";
+		};
+		FAF427D72F6AC67B00450B20 /* Nexus */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				FAF427F82F6AC67B00450B20 /* Exceptions for "Nexus" folder in "Nexus" target */,
+			);
+			path = Nexus;
+			sourceTree = "<group>";
+		};
+		FAF427E92F6AC67B00450B20 /* NexusTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = NexusTests;
+			sourceTree = "<group>";
+		};
+		FAF427F32F6AC67B00450B20 /* NexusUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = NexusUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		FAC0A00931A0000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+		FAE5DC912F838764001CEE4E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+				FAC0A00431A0000000000001 /* NexusAgentCore.framework in Frameworks */,
+				FAC0A10931A1000000000001 /* Textual in Frameworks */,
+			);
+		};
+		FAE5DC9D2F838765001CEE4E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+		FAE5DCA72F838765001CEE4E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+		FAF427D22F6AC67B00450B20 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+				FAC0A00331A0000000000001 /* NexusAgentCore.framework in Frameworks */,
+				FA7AE6F62F6D5B1900F02B06 /* Textual in Frameworks */,
+				FA8971672F6C3BF0005DB87F /* SwiftOpenAI in Frameworks */,
+				FAFCFBA02F93799400D963E4 /* Markdown in Frameworks */,
+				FAFF5A002F7D3CCE003681A0 /* SwiftTerm in Frameworks */,
+				FAFF5A042F7D3CCE003681A0 /* termcast in Frameworks */,
+				FAD0DB692F7BE03800B88012 /* StoreKit.framework in Frameworks */,
+				FA6468BD2F76DAD7009CC4EA /* SwiftLlama in Frameworks */,
+				FAFF5A022F7D3CCE003681A0 /* SwiftTermFuzz in Frameworks */,
+				FA89716E2F6C3ECE005DB87F /* AcknowList in Frameworks */,
+			);
+		};
+		FAF427E32F6AC67B00450B20 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+		FAF427ED2F6AC67B00450B20 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		FA4C97552F868805004B8476 /* Recovered References */ = {
+			isa = PBXGroup;
+			children = (
+				FAC0A10531A0000000000001 /* NexusAgentCore/AgentToolName.swift */,
+				FAC0A10631A0000000000001 /* NexusAgentCore/OpenAIAgentPayloads.swift */,
+				FAC0A10731A0000000000001 /* NexusAgentCore/OpenAIToolDefinitionCatalog.swift */,
+				FAC0A10831A0000000000001 /* NexusAgentCore/PromptContextSupport.swift */,
+			);
+			name = "Recovered References";
+			sourceTree = "<group>";
+		};
+		FAD0DB672F7BE03800B88012 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				FAD0DB682F7BE03800B88012 /* StoreKit.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		FAF427CC2F6AC67B00450B20 = {
+			isa = PBXGroup;
+			children = (
+				FA2A61962F6ACA220055E4D4 /* Design.md */,
+				FAE5DC8F2F8383DA001CEE4E /* README.md */,
+				FAC0A00231A0000000000001 /* NexusAgentCore */,
+				FAF427D72F6AC67B00450B20 /* Nexus */,
+				FAF427E92F6AC67B00450B20 /* NexusTests */,
+				FAF427F32F6AC67B00450B20 /* NexusUITests */,
+				FAE5DC952F838764001CEE4E /* NexusWatch Watch App */,
+				FAE5DCA32F838765001CEE4E /* NexusWatch Watch AppTests */,
+				FAE5DCAD2F838765001CEE4E /* NexusWatch Watch AppUITests */,
+				FAD0DB672F7BE03800B88012 /* Frameworks */,
+				FAF427D62F6AC67B00450B20 /* Products */,
+				FA4C97552F868805004B8476 /* Recovered References */,
+			);
+			sourceTree = "<group>";
+		};
+		FAF427D62F6AC67B00450B20 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FAC0A00131A0000000000001 /* NexusAgentCore.framework */,
+				FAF427D52F6AC67B00450B20 /* Nexus.app */,
+				FAF427E62F6AC67B00450B20 /* NexusTests.xctest */,
+				FAF427F02F6AC67B00450B20 /* NexusUITests.xctest */,
+				FAE5DC942F838764001CEE4E /* NexusWatch Watch App.app */,
+				FAE5DCA02F838765001CEE4E /* NexusWatch Watch AppTests.xctest */,
+				FAE5DCAA2F838765001CEE4E /* NexusWatch Watch AppUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		FAC0A00C31A0000000000001 /* NexusAgentCore */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FAC0A00F31A0000000000001 /* Build configuration list for PBXNativeTarget "NexusAgentCore" */;
+			buildPhases = (
+				FAC0A00A31A0000000000001 /* Sources */,
+				FAC0A00931A0000000000001 /* Frameworks */,
+				FAC0A00B31A0000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			name = NexusAgentCore;
+			productName = NexusAgentCore;
+			productReference = FAC0A00131A0000000000001 /* NexusAgentCore.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		FAE5DC932F838764001CEE4E /* NexusWatch Watch App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FAE5DCB52F838765001CEE4E /* Build configuration list for PBXNativeTarget "NexusWatch Watch App" */;
+			buildPhases = (
+				FAE5DC902F838764001CEE4E /* Sources */,
+				FAE5DC912F838764001CEE4E /* Frameworks */,
+				FAE5DC922F838764001CEE4E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				FAC0A00831A0000000000001 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				FAE5DC952F838764001CEE4E /* NexusWatch Watch App */,
+			);
+			name = "NexusWatch Watch App";
+			packageProductDependencies = (
+				FA7AE6F52F6D5B1900F02B06 /* Textual */,
+			);
+			productName = "NexusWatch Watch App";
+			productReference = FAE5DC942F838764001CEE4E /* NexusWatch Watch App.app */;
+			productType = "com.apple.product-type.application";
+		};
+		FAE5DC9F2F838765001CEE4E /* NexusWatch Watch AppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FAE5DCB92F838765001CEE4E /* Build configuration list for PBXNativeTarget "NexusWatch Watch AppTests" */;
+			buildPhases = (
+				FAE5DC9C2F838765001CEE4E /* Sources */,
+				FAE5DC9D2F838765001CEE4E /* Frameworks */,
+				FAE5DC9E2F838765001CEE4E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				FAE5DCA22F838765001CEE4E /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				FAE5DCA32F838765001CEE4E /* NexusWatch Watch AppTests */,
+			);
+			name = "NexusWatch Watch AppTests";
+			productName = "NexusWatch Watch AppTests";
+			productReference = FAE5DCA02F838765001CEE4E /* NexusWatch Watch AppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		FAE5DCA92F838765001CEE4E /* NexusWatch Watch AppUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FAE5DCBC2F838765001CEE4E /* Build configuration list for PBXNativeTarget "NexusWatch Watch AppUITests" */;
+			buildPhases = (
+				FAE5DCA62F838765001CEE4E /* Sources */,
+				FAE5DCA72F838765001CEE4E /* Frameworks */,
+				FAE5DCA82F838765001CEE4E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				FAE5DCAC2F838765001CEE4E /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				FAE5DCAD2F838765001CEE4E /* NexusWatch Watch AppUITests */,
+			);
+			name = "NexusWatch Watch AppUITests";
+			productName = "NexusWatch Watch AppUITests";
+			productReference = FAE5DCAA2F838765001CEE4E /* NexusWatch Watch AppUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		FAF427D42F6AC67B00450B20 /* Nexus */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FAF427F92F6AC67B00450B20 /* Build configuration list for PBXNativeTarget "Nexus" */;
+			buildPhases = (
+				FAF427D12F6AC67B00450B20 /* Sources */,
+				FAF427D22F6AC67B00450B20 /* Frameworks */,
+				FAF427D32F6AC67B00450B20 /* Resources */,
+				FAE5DCB82F838765001CEE4E /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				FAC0A00731A0000000000001 /* PBXTargetDependency */,
+				FAE5DCB32F838765001CEE4E /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				FAC0A00231A0000000000001 /* NexusAgentCore */,
+				FAF427D72F6AC67B00450B20 /* Nexus */,
+			);
+			name = Nexus;
+			packageProductDependencies = (
+				FA8971662F6C3BF0005DB87F /* SwiftOpenAI */,
+				FA89716D2F6C3ECE005DB87F /* AcknowList */,
+				FA7AE6F52F6D5B1900F02B06 /* Textual */,
+				FA6468BC2F76DAD7009CC4EA /* SwiftLlama */,
+				FAFF59FF2F7D3CCE003681A0 /* SwiftTerm */,
+				FAFF5A012F7D3CCE003681A0 /* SwiftTermFuzz */,
+				FAFF5A032F7D3CCE003681A0 /* termcast */,
+				FAFCFB9F2F93799400D963E4 /* Markdown */,
+			);
+			productName = Nexus;
+			productReference = FAF427D52F6AC67B00450B20 /* Nexus.app */;
+			productType = "com.apple.product-type.application";
+		};
+		FAF427E52F6AC67B00450B20 /* NexusTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FAF427FE2F6AC67B00450B20 /* Build configuration list for PBXNativeTarget "NexusTests" */;
+			buildPhases = (
+				FAF427E22F6AC67B00450B20 /* Sources */,
+				FAF427E32F6AC67B00450B20 /* Frameworks */,
+				FAF427E42F6AC67B00450B20 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				FAF427E82F6AC67B00450B20 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				FAF427E92F6AC67B00450B20 /* NexusTests */,
+			);
+			name = NexusTests;
+			productName = NexusTests;
+			productReference = FAF427E62F6AC67B00450B20 /* NexusTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		FAF427EF2F6AC67B00450B20 /* NexusUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FAF428012F6AC67B00450B20 /* Build configuration list for PBXNativeTarget "NexusUITests" */;
+			buildPhases = (
+				FAF427EC2F6AC67B00450B20 /* Sources */,
+				FAF427ED2F6AC67B00450B20 /* Frameworks */,
+				FAF427EE2F6AC67B00450B20 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				FAF427F22F6AC67B00450B20 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				FAF427F32F6AC67B00450B20 /* NexusUITests */,
+			);
+			name = NexusUITests;
+			productName = NexusUITests;
+			productReference = FAF427F02F6AC67B00450B20 /* NexusUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		FAF427CD2F6AC67B00450B20 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2640;
+				LastUpgradeCheck = 2640;
+				TargetAttributes = {
+					FAC0A00C31A0000000000001 = {
+						CreatedOnToolsVersion = 26.4;
+					};
+					FAE5DC932F838764001CEE4E = {
+						CreatedOnToolsVersion = 26.4;
+					};
+					FAE5DC9F2F838765001CEE4E = {
+						CreatedOnToolsVersion = 26.4;
+						TestTargetID = FAE5DC932F838764001CEE4E;
+					};
+					FAE5DCA92F838765001CEE4E = {
+						CreatedOnToolsVersion = 26.4;
+						TestTargetID = FAE5DC932F838764001CEE4E;
+					};
+					FAF427D42F6AC67B00450B20 = {
+						CreatedOnToolsVersion = 26.3;
+						SystemCapabilities = {
+							com.apple.iCloud = {
+								enabled = 1;
+							};
+						};
+					};
+					FAF427E52F6AC67B00450B20 = {
+						CreatedOnToolsVersion = 26.3;
+						TestTargetID = FAF427D42F6AC67B00450B20;
+					};
+					FAF427EF2F6AC67B00450B20 = {
+						CreatedOnToolsVersion = 26.3;
+						TestTargetID = FAF427D42F6AC67B00450B20;
+					};
+				};
+			};
+			buildConfigurationList = FAF427D02F6AC67B00450B20 /* Build configuration list for PBXProject "Nexus" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				es,
+				fr,
+				"zh-Hans",
+				"zh-Hant",
+				ja,
+			);
+			mainGroup = FAF427CC2F6AC67B00450B20;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				FA8971652F6C3BF0005DB87F /* XCRemoteSwiftPackageReference "SwiftOpenAI" */,
+				FA89716C2F6C3ECE005DB87F /* XCRemoteSwiftPackageReference "AcknowList" */,
+				FA7AE6F42F6D5B1900F02B06 /* XCRemoteSwiftPackageReference "textual" */,
+				FA6468BB2F76DAD7009CC4EA /* XCRemoteSwiftPackageReference "swift-llama-cpp" */,
+				FAFF59FE2F7D3CCE003681A0 /* XCRemoteSwiftPackageReference "SwiftTerm" */,
+				FAFCFB9E2F93799400D963E4 /* XCRemoteSwiftPackageReference "swift-markdown" */,
+			);
+			preferredProjectObjectVersion = 100;
+			productRefGroup = FAF427D62F6AC67B00450B20 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FAC0A00C31A0000000000001 /* NexusAgentCore */,
+				FAF427D42F6AC67B00450B20 /* Nexus */,
+				FAF427E52F6AC67B00450B20 /* NexusTests */,
+				FAF427EF2F6AC67B00450B20 /* NexusUITests */,
+				FAE5DC932F838764001CEE4E /* NexusWatch Watch App */,
+				FAE5DC9F2F838765001CEE4E /* NexusWatch Watch AppTests */,
+				FAE5DCA92F838765001CEE4E /* NexusWatch Watch AppUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		FAC0A00B31A0000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		FAE5DC922F838764001CEE4E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		FAE5DC9E2F838765001CEE4E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		FAE5DCA82F838765001CEE4E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		FAF427D32F6AC67B00450B20 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		FAF427E42F6AC67B00450B20 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		FAF427EE2F6AC67B00450B20 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		FAC0A00A31A0000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+				FAC0A10131A0000000000001 /* NexusAgentCore/AgentToolName.swift in Sources */,
+				FAC0A10231A0000000000001 /* NexusAgentCore/OpenAIAgentPayloads.swift in Sources */,
+				FAC0A10331A0000000000001 /* NexusAgentCore/OpenAIToolDefinitionCatalog.swift in Sources */,
+				FAC0A10431A0000000000001 /* NexusAgentCore/PromptContextSupport.swift in Sources */,
+			);
+		};
+		FAE5DC902F838764001CEE4E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		FAE5DC9C2F838765001CEE4E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		FAE5DCA62F838765001CEE4E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		FAF427D12F6AC67B00450B20 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		FAF427E22F6AC67B00450B20 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		FAF427EC2F6AC67B00450B20 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		FAC0A00731A0000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FAC0A00C31A0000000000001 /* NexusAgentCore */;
+			targetProxy = FAC0A00531A0000000000001 /* PBXContainerItemProxy */;
+		};
+		FAC0A00831A0000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FAC0A00C31A0000000000001 /* NexusAgentCore */;
+			targetProxy = FAC0A00631A0000000000001 /* PBXContainerItemProxy */;
+		};
+		FAE5DCA22F838765001CEE4E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FAE5DC932F838764001CEE4E /* NexusWatch Watch App */;
+			targetProxy = FAE5DCA12F838765001CEE4E /* PBXContainerItemProxy */;
+		};
+		FAE5DCAC2F838765001CEE4E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FAE5DC932F838764001CEE4E /* NexusWatch Watch App */;
+			targetProxy = FAE5DCAB2F838765001CEE4E /* PBXContainerItemProxy */;
+		};
+		FAE5DCB32F838765001CEE4E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FAE5DC932F838764001CEE4E /* NexusWatch Watch App */;
+			targetProxy = FAE5DCB22F838765001CEE4E /* PBXContainerItemProxy */;
+		};
+		FAF427E82F6AC67B00450B20 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FAF427D42F6AC67B00450B20 /* Nexus */;
+			targetProxy = FAF427E72F6AC67B00450B20 /* PBXContainerItemProxy */;
+		};
+		FAF427F22F6AC67B00450B20 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FAF427D42F6AC67B00450B20 /* Nexus */;
+			targetProxy = FAF427F12F6AC67B00450B20 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		FAC0A00D31A0000000000001 /* Debug configuration for PBXNativeTarget "NexusAgentCore" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DEVELOPMENT_TEAM = "";
+				DRIVERKIT_DEPLOYMENT_TARGET = 25.0;
+				ENABLE_MODULE_VERIFIER = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MACH_O_TYPE = staticlib;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
+				PRODUCT_BUNDLE_IDENTIFIER = com.myteam.NexusClientSoftware.NexusAgentCore;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SUPPORTED_PLATFORMS = "$(AVAILABLE_PLATFORMS)";
+				SUPPORTS_MACCATALYST = YES;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,3,4,6,7";
+				TVOS_DEPLOYMENT_TARGET = 26.0;
+				WATCHOS_DEPLOYMENT_TARGET = 26.0;
+				XROS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Debug;
+		};
+		FAC0A00E31A0000000000001 /* Release configuration for PBXNativeTarget "NexusAgentCore" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DEVELOPMENT_TEAM = "";
+				DRIVERKIT_DEPLOYMENT_TARGET = 25.0;
+				ENABLE_MODULE_VERIFIER = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MACH_O_TYPE = staticlib;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
+				PRODUCT_BUNDLE_IDENTIFIER = com.myteam.NexusClientSoftware.NexusAgentCore;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SUPPORTED_PLATFORMS = "$(AVAILABLE_PLATFORMS)";
+				SUPPORTS_MACCATALYST = YES;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,3,4,6,7";
+				TVOS_DEPLOYMENT_TARGET = 26.0;
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 26.0;
+				XROS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Release;
+		};
+		FAE5DCB62F838765001CEE4E /* Debug configuration for PBXNativeTarget "NexusWatch Watch App" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "Nexus App Icon";
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
+				CODE_SIGN_ENTITLEMENTS = "NexusWatch Watch App/NexusWatch.entitlements";
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Nexus;
+				INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription = "Nexus needs to access Reminders to allow Tool from editing your calendar. ";
+				INFOPLIST_KEY_NSRemindersFullAccessUsageDescription = "Nexus needs to access Reminders to allow Tool from adding reminders. ";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.myteam.NexusClientSoftware;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.9;
+				PRODUCT_BUNDLE_IDENTIFIER = com.myteam.NexusClientSoftware.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Debug;
+		};
+		FAE5DCB72F838765001CEE4E /* Release configuration for PBXNativeTarget "NexusWatch Watch App" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "Nexus App Icon";
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
+				CODE_SIGN_ENTITLEMENTS = "NexusWatch Watch App/NexusWatch.entitlements";
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Nexus;
+				INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription = "Nexus needs to access Reminders to allow Tool from editing your calendar. ";
+				INFOPLIST_KEY_NSRemindersFullAccessUsageDescription = "Nexus needs to access Reminders to allow Tool from adding reminders. ";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.myteam.NexusClientSoftware;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.9;
+				PRODUCT_BUNDLE_IDENTIFIER = com.myteam.NexusClientSoftware.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Release;
+		};
+		FAE5DCBA2F838765001CEE4E /* Debug configuration for PBXNativeTarget "NexusWatch Watch AppTests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.myteam.NexusClientSoftware.NexusWatch-Watch-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/NexusWatch Watch App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/NexusWatch Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Debug;
+		};
+		FAE5DCBB2F838765001CEE4E /* Release configuration for PBXNativeTarget "NexusWatch Watch AppTests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.myteam.NexusClientSoftware.NexusWatch-Watch-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/NexusWatch Watch App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/NexusWatch Watch App";
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Release;
+		};
+		FAE5DCBD2F838765001CEE4E /* Debug configuration for PBXNativeTarget "NexusWatch Watch AppUITests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.myteam.NexusClientSoftware.NexusWatch-Watch-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = "NexusWatch Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Debug;
+		};
+		FAE5DCBE2F838765001CEE4E /* Release configuration for PBXNativeTarget "NexusWatch Watch AppUITests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.myteam.NexusClientSoftware.NexusWatch-Watch-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = "NexusWatch Watch App";
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Release;
+		};
+		FAF427FA2F6AC67B00450B20 /* Debug configuration for PBXNativeTarget "Nexus" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "Nexus App Icon";
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
+				CODE_SIGN_ENTITLEMENTS = Nexus/Nexus.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_FILE_ACCESS_DOWNLOADS_FOLDER = readwrite;
+				ENABLE_FILE_ACCESS_MOVIES_FOLDER = readwrite;
+				ENABLE_FILE_ACCESS_MUSIC_FOLDER = readwrite;
+				ENABLE_FILE_ACCESS_PICTURE_FOLDER = readwrite;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_BLUETOOTH = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PRINTING = NO;
+				ENABLE_RESOURCE_ACCESS_USB = NO;
+				ENABLE_USER_SELECTED_FILES = readwrite;
+				EXCLUDED_SOURCE_FILE_NAMES = (
+					asbestos.c,
+					gen.c,
+					helpers.c,
+					bits.S,
+					control.S,
+					entry.S,
+					math.S,
+					memory.S,
+					misc.S,
+					string.S,
+				);
+				"EXCLUDED_SOURCE_FILE_NAMES[sdk=macosx*][arch=x86_64]" = (
+					asbestos.c,
+					gen.c,
+					helpers.c,
+					bits.S,
+					control.S,
+					entry.S,
+					math.S,
+					memory.S,
+					misc.S,
+					string.S,
+				);
+				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/NexusAgentCore/Tools/LocalShellRuntime",
+				);
+				INFOPLIST_FILE = Nexus/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Nexus;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace = YES;
+				INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription = "Nexus needs to access Calendar to allow Tool from editing it.";
+				INFOPLIST_KEY_NSDesktopFolderUsageDescription = "Nexus needs to access Deskop Folder to allow Tool from browing the file. ";
+				INFOPLIST_KEY_NSDocumentsFolderUsageDescription = "Nexus needs to access Documents Folder to allow Tool from browing the file. ";
+				INFOPLIST_KEY_NSDownloadsFolderUsageDescription = "Nexus needs to access Downloads Folder to allow Tool from browing the file. ";
+				INFOPLIST_KEY_NSFileProviderDomainUsageDescription = "Nexus needs to access File Provider Domain to allow Tool from browing the file. ";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Nexus uses the local network to mirror active conversation state with nearby devices.";
+				INFOPLIST_KEY_NSLocationUsageDescription = "Nexus can share your current location with the assistant when you explicitly use the location tool.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Nexus can share your current location with the assistant when you explicitly use the location tool.";
+				INFOPLIST_KEY_NSRemindersFullAccessUsageDescription = "Nexus needs to access Reminders to allow Tool from adding reminders. ";
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIFileSharingEnabled[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIFileSharingEnabled[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.9;
+				PRODUCT_BUNDLE_IDENTIFIER = com.myteam.NexusClientSoftware;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = auto;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "NexusAgentCore/Nexus-Bridging-Header.h";
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				XROS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Debug;
+		};
+		FAF427FB2F6AC67B00450B20 /* Release configuration for PBXNativeTarget "Nexus" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "Nexus App Icon";
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
+				CODE_SIGN_ENTITLEMENTS = Nexus/Nexus.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_FILE_ACCESS_DOWNLOADS_FOLDER = readwrite;
+				ENABLE_FILE_ACCESS_MOVIES_FOLDER = readwrite;
+				ENABLE_FILE_ACCESS_MUSIC_FOLDER = readwrite;
+				ENABLE_FILE_ACCESS_PICTURE_FOLDER = readwrite;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_BLUETOOTH = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PRINTING = NO;
+				ENABLE_RESOURCE_ACCESS_USB = NO;
+				ENABLE_USER_SELECTED_FILES = readwrite;
+				EXCLUDED_SOURCE_FILE_NAMES = (
+					asbestos.c,
+					gen.c,
+					helpers.c,
+					bits.S,
+					control.S,
+					entry.S,
+					math.S,
+					memory.S,
+					misc.S,
+					string.S,
+				);
+				"EXCLUDED_SOURCE_FILE_NAMES[sdk=macosx*][arch=x86_64]" = (
+					asbestos.c,
+					gen.c,
+					helpers.c,
+					bits.S,
+					control.S,
+					entry.S,
+					math.S,
+					memory.S,
+					misc.S,
+					string.S,
+				);
+				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/NexusAgentCore/Tools/LocalShellRuntime",
+				);
+				INFOPLIST_FILE = Nexus/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Nexus;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace = YES;
+				INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription = "Nexus needs to access Calendar to allow Tool from editing it.";
+				INFOPLIST_KEY_NSDesktopFolderUsageDescription = "Nexus needs to access Deskop Folder to allow Tool from browing the file. ";
+				INFOPLIST_KEY_NSDocumentsFolderUsageDescription = "Nexus needs to access Documents Folder to allow Tool from browing the file. ";
+				INFOPLIST_KEY_NSDownloadsFolderUsageDescription = "Nexus needs to access Downloads Folder to allow Tool from browing the file. ";
+				INFOPLIST_KEY_NSFileProviderDomainUsageDescription = "Nexus needs to access File Provider Domain to allow Tool from browing the file. ";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Nexus uses the local network to mirror active conversation state with nearby devices.";
+				INFOPLIST_KEY_NSLocationUsageDescription = "Nexus can share your current location with the assistant when you explicitly use the location tool.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Nexus can share your current location with the assistant when you explicitly use the location tool.";
+				INFOPLIST_KEY_NSRemindersFullAccessUsageDescription = "Nexus needs to access Reminders to allow Tool from adding reminders. ";
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIFileSharingEnabled[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIFileSharingEnabled[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.9;
+				PRODUCT_BUNDLE_IDENTIFIER = com.myteam.NexusClientSoftware;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = auto;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "NexusAgentCore/Nexus-Bridging-Header.h";
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				XROS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Release;
+		};
+		FAF427FC2F6AC67B00450B20 /* Debug configuration for PBXProject "Nexus" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"LOG_HANDLER_STDERR=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_INHIBIT_ALL_WARNINGS = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-Wl,-w",
+				);
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		FAF427FD2F6AC67B00450B20 /* Release configuration for PBXProject "Nexus" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"LOG_HANDLER_STDERR=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_INHIBIT_ALL_WARNINGS = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-Wl,-w",
+				);
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Release;
+		};
+		FAF427FF2F6AC67B00450B20 /* Debug configuration for PBXNativeTarget "NexusTests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.myteam.NexusTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Nexus.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Nexus";
+				XROS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Debug;
+		};
+		FAF428002F6AC67B00450B20 /* Release configuration for PBXNativeTarget "NexusTests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.myteam.NexusTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Nexus.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Nexus";
+				XROS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Release;
+		};
+		FAF428022F6AC67B00450B20 /* Debug configuration for PBXNativeTarget "NexusUITests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.myteam.NexusUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SDKROOT = auto;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_TARGET_NAME = Nexus;
+				XROS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Debug;
+		};
+		FAF428032F6AC67B00450B20 /* Release configuration for PBXNativeTarget "NexusUITests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.myteam.NexusUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_TARGET_NAME = Nexus;
+				XROS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		FAC0A00F31A0000000000001 /* Build configuration list for PBXNativeTarget "NexusAgentCore" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FAC0A00D31A0000000000001 /* Debug configuration for PBXNativeTarget "NexusAgentCore" */,
+				FAC0A00E31A0000000000001 /* Release configuration for PBXNativeTarget "NexusAgentCore" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		FAE5DCB52F838765001CEE4E /* Build configuration list for PBXNativeTarget "NexusWatch Watch App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FAE5DCB62F838765001CEE4E /* Debug configuration for PBXNativeTarget "NexusWatch Watch App" */,
+				FAE5DCB72F838765001CEE4E /* Release configuration for PBXNativeTarget "NexusWatch Watch App" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		FAE5DCB92F838765001CEE4E /* Build configuration list for PBXNativeTarget "NexusWatch Watch AppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FAE5DCBA2F838765001CEE4E /* Debug configuration for PBXNativeTarget "NexusWatch Watch AppTests" */,
+				FAE5DCBB2F838765001CEE4E /* Release configuration for PBXNativeTarget "NexusWatch Watch AppTests" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		FAE5DCBC2F838765001CEE4E /* Build configuration list for PBXNativeTarget "NexusWatch Watch AppUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FAE5DCBD2F838765001CEE4E /* Debug configuration for PBXNativeTarget "NexusWatch Watch AppUITests" */,
+				FAE5DCBE2F838765001CEE4E /* Release configuration for PBXNativeTarget "NexusWatch Watch AppUITests" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		FAF427D02F6AC67B00450B20 /* Build configuration list for PBXProject "Nexus" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FAF427FC2F6AC67B00450B20 /* Debug configuration for PBXProject "Nexus" */,
+				FAF427FD2F6AC67B00450B20 /* Release configuration for PBXProject "Nexus" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		FAF427F92F6AC67B00450B20 /* Build configuration list for PBXNativeTarget "Nexus" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FAF427FA2F6AC67B00450B20 /* Debug configuration for PBXNativeTarget "Nexus" */,
+				FAF427FB2F6AC67B00450B20 /* Release configuration for PBXNativeTarget "Nexus" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		FAF427FE2F6AC67B00450B20 /* Build configuration list for PBXNativeTarget "NexusTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FAF427FF2F6AC67B00450B20 /* Debug configuration for PBXNativeTarget "NexusTests" */,
+				FAF428002F6AC67B00450B20 /* Release configuration for PBXNativeTarget "NexusTests" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		FAF428012F6AC67B00450B20 /* Build configuration list for PBXNativeTarget "NexusUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FAF428022F6AC67B00450B20 /* Debug configuration for PBXNativeTarget "NexusUITests" */,
+				FAF428032F6AC67B00450B20 /* Release configuration for PBXNativeTarget "NexusUITests" */,
+			);
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		FA6468BB2F76DAD7009CC4EA /* XCRemoteSwiftPackageReference "swift-llama-cpp" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/pgorzelany/swift-llama-cpp";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.2.0;
+			};
+		};
+		FA7AE6F42F6D5B1900F02B06 /* XCRemoteSwiftPackageReference "textual" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/gonzalezreal/textual";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.3.1;
+			};
+		};
+		FA8971652F6C3BF0005DB87F /* XCRemoteSwiftPackageReference "SwiftOpenAI" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SwiftBeta/SwiftOpenAI.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.9.0;
+			};
+		};
+		FA89716C2F6C3ECE005DB87F /* XCRemoteSwiftPackageReference "AcknowList" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/vtourraine/AcknowList";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 3.4.1;
+			};
+		};
+		FAFCFB9E2F93799400D963E4 /* XCRemoteSwiftPackageReference "swift-markdown" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/swiftlang/swift-markdown.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.7.3;
+			};
+		};
+		FAFF59FE2F7D3CCE003681A0 /* XCRemoteSwiftPackageReference "SwiftTerm" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/migueldeicaza/SwiftTerm";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.5.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		FA6468BC2F76DAD7009CC4EA /* SwiftLlama */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FA6468BB2F76DAD7009CC4EA /* XCRemoteSwiftPackageReference "swift-llama-cpp" */;
+			productName = SwiftLlama;
+		};
+		FA7AE6F52F6D5B1900F02B06 /* Textual */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FA7AE6F42F6D5B1900F02B06 /* XCRemoteSwiftPackageReference "textual" */;
+			productName = Textual;
+		};
+		FA8971662F6C3BF0005DB87F /* SwiftOpenAI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FA8971652F6C3BF0005DB87F /* XCRemoteSwiftPackageReference "SwiftOpenAI" */;
+			productName = SwiftOpenAI;
+		};
+		FA89716D2F6C3ECE005DB87F /* AcknowList */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FA89716C2F6C3ECE005DB87F /* XCRemoteSwiftPackageReference "AcknowList" */;
+			productName = AcknowList;
+		};
+		FAFCFB9F2F93799400D963E4 /* Markdown */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FAFCFB9E2F93799400D963E4 /* XCRemoteSwiftPackageReference "swift-markdown" */;
+			productName = Markdown;
+		};
+		FAFF59FF2F7D3CCE003681A0 /* SwiftTerm */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FAFF59FE2F7D3CCE003681A0 /* XCRemoteSwiftPackageReference "SwiftTerm" */;
+			productName = SwiftTerm;
+		};
+		FAFF5A012F7D3CCE003681A0 /* SwiftTermFuzz */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FAFF59FE2F7D3CCE003681A0 /* XCRemoteSwiftPackageReference "SwiftTerm" */;
+			productName = SwiftTermFuzz;
+		};
+		FAFF5A032F7D3CCE003681A0 /* termcast */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FAFF59FE2F7D3CCE003681A0 /* XCRemoteSwiftPackageReference "SwiftTerm" */;
+			productName = termcast;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = FAF427CD2F6AC67B00450B20 /* Project object */;
+}
